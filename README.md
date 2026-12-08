@@ -1,5 +1,10 @@
 # Laravel SMS Gateway
 
+[![Latest version](https://img.shields.io/packagist/v/cmstechnosolutions/laravel-sms-gateway.svg)](https://packagist.org/packages/cmstechnosolutions/laravel-sms-gateway)
+[![Tests](https://github.com/cmstechnosolutions/laravel-sms-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/cmstechnosolutions/laravel-sms-gateway/actions/workflows/tests.yml)
+[![PHP version](https://img.shields.io/packagist/dependency-v/cmstechnosolutions/laravel-sms-gateway/php.svg)](https://packagist.org/packages/cmstechnosolutions/laravel-sms-gateway)
+[![License](https://img.shields.io/packagist/l/cmstechnosolutions/laravel-sms-gateway.svg)](LICENSE)
+
 Send SMS from a Laravel app through the [CMS Techno Solutions SMS gateway](https://sms.cmstechnosolutions.com).
 
 - Signed requests, so a stolen API key alone cannot send.
@@ -196,6 +201,14 @@ X-Request-Signature: t=<unix time>,v1=<HMAC-SHA256 of "<time>.<METHOD>.<path>.<b
 ```
 
 The package adds it for you. The time must be within 5 minutes of the gateway's clock, and a signed send is accepted once.
+
+## Security
+
+Please report a security problem privately, as [SECURITY.md](SECURITY.md) explains, not in a public issue.
+
+## Changes
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 

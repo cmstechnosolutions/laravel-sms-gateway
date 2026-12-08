@@ -1,10 +1,35 @@
 {
     "name": "cmstechnosolutions/laravel-sms-gateway",
     "description": "Send SMS from a Laravel app through the CMS Techno Solutions SMS gateway: signed requests, delivery reports, a notification channel and a test fake.",
-    "keywords": ["laravel", "sms", "sri lanka", "notifications", "cms techno solutions"],
-    "homepage": "https://github.com/cmstechnosolutions/laravel-sms-gateway",
+    "keywords": [
+        "laravel",
+        "sms",
+        "sms gateway",
+        "sri lanka",
+        "sinhala",
+        "tamil",
+        "notifications",
+        "notification channel",
+        "webhook",
+        "hmac",
+        "cms techno solutions"
+    ],
+    "homepage": "https://sms.cmstechnosolutions.com",
     "license": "MIT",
     "type": "library",
+    "authors": [
+        {
+            "name": "CMS Techno Solutions",
+            "homepage": "https://cmstechnosolutions.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/cmstechnosolutions/laravel-sms-gateway/issues",
+        "source": "https://github.com/cmstechnosolutions/laravel-sms-gateway",
+        "docs": "https://github.com/cmstechnosolutions/laravel-sms-gateway#readme",
+        "security": "https://github.com/cmstechnosolutions/laravel-sms-gateway/security/policy"
+    },
     "require": {
         "php": "^8.2",
         "guzzlehttp/guzzle": "^7.8",
